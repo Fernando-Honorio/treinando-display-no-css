@@ -1,0 +1,26 @@
+/*--display inline serve para elementos em linha, nao para blocos, nao é possivel definir largura e altura--*/
+
+/*--display block serve para elementos em bloco, cada elemento inicia em uma nova linha, é possivel definir largura e altura--*/
+
+/*--display inline-block é uma mistura de block e inline, os elementos ficam um ao lado do outro, mas é possivel definir largura e altura--*/
+
+.div1 {
+    display: inline-block; 
+    width: 200px;
+    height: 200px;
+    background-color: red;
+}
+
+.div2 {
+    display: inline-block;
+    width: 200px;
+    height: 500px;
+    background-color: blue;
+}
+
+.div3 {
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    background-color: green;
+}
